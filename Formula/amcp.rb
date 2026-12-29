@@ -1,8 +1,8 @@
 class Amcp < Formula
   desc "Command-line client for AnythingMCP, the open-source MCP gateway"
   homepage "https://anythingmcp.com"
-  url "https://registry.npmjs.org/@anythingmcp/cli/-/cli-0.1.8.tgz"
-  sha256 "ae29e80ae6fd01e2eb67aac8b2ffda9a9b4ba1e91adfa5d2079bdf101a311104"
+  url "https://registry.npmjs.org/@anythingmcp/cli/-/cli-0.1.9.tgz"
+  sha256 "3c8779283b368a5f1ef10a9041134443c593eab92b336d79a37753557131b83f"
   license "AGPL-3.0-only"
 
   depends_on "node"
